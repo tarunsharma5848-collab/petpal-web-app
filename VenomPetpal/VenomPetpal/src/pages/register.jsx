@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import Nav from "../components/navbar";
 import { auth } from "../firebaseconfig";
-import Footer from "../components/Footer";
+import Footer from "../components/footer";
 
 function register() {
   let [name, setName] = useState("");
